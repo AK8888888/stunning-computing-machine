@@ -1,2 +1,2 @@
 # stunning-computing-machine
-Разработка стратегии для создания площадки токенизации реальных активов, смарт контрактов и их инфраструктуры.
+Developing a strategy for creating a platform for the tokenization of real-world assets, smart contracts, and blockchain infrastructure.
